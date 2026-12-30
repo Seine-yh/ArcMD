@@ -61,6 +61,9 @@
       "keychainProfile": "arcmd-notary"
     }
   },
+  "android": {
+    "identifier": "com.cizai.arcmd.phonetest"
+  },
   "linux": {
     "webview": false,
     "comment": "Native Markdown and rich-text editor",
